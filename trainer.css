@@ -1,0 +1,15 @@
+/* LensoLingua Kartentrainer – Ergänzungen zum gemeinsamen Stil: eigene App auf dem Home-Bildschirm, mit Platz für Uhr und Bedienleiste */
+:root{--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px);--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px)}
+body{padding-top:var(--st)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:var(--st);background:var(--bg);z-index:8}
+.rh{top:var(--st)}
+.top,footer,.home,.page{padding-left:max(20px,var(--sl),calc((100% - 1120px)/2));padding-right:max(20px,var(--sr),calc((100% - 1120px)/2))}.page{padding-left:max(20px,var(--sl));padding-right:max(20px,var(--sr))}
+footer{padding-bottom:max(24px,calc(var(--sb) + 10px))}
+.stage{padding-bottom:max(48px,calc(var(--sb) + 28px))}
+#toast{bottom:max(26px,calc(var(--sb) + 14px))}
+.dot::after{content:"";position:absolute;top:6px;right:6px;width:11px;height:11px;border-radius:50%;background:var(--sal);border:2px solid var(--bg);box-sizing:content-box;margin:-2px}
+.fst{padding-top:26px}.fst .hint,.page .hint{font-size:17px}
+.page a{color:var(--sal)}
+@media (max-width:899px){.run>.work{min-height:calc(100dvh - var(--st))}}
+@media (max-width:760px){.top,footer,.home,.page{padding-left:max(24px,var(--sl));padding-right:max(24px,var(--sr))}}
+@media (min-width:900px){body.full #top{display:none}}
